@@ -25,9 +25,8 @@ Senior Java Backend Engineer: 8 лет в backend-разработке, из н�
 - Построил RAG поверх версионируемой базы знаний в PostgreSQL (Full-Text Search, гибридный поиск на pgvector) с grounding guardrails и контуром офлайн-оценки на данных, размеченных человеком.
 - **Bali DJ School** — AI-бот первой линии для Instagram Direct на Cloudflare Workers и Supabase; надёжность обеспечивают PGMQ-очереди, outbox, контроль конкурентной обработки одного лида и ограниченные повторы. 625 лидов за четыре месяца, медиана первого ответа сократилась примерно с 2,5 часа до 1 минуты.
 - **Wedroom** — мультитенантный SaaS для свадебных агентств на Next.js, Fastify, tRPC, Prisma и PostgreSQL, в production с первым агентством с ноября 2026.
-- **AI Incident Assistant** ([open source](https://github.com/BademusEv/AI-Incident-Assistant)) — сервис первичного разбора инцидентов на Java 21, Spring Boot и Spring AI: детерминированный пайплайн вокруг LLM с очисткой персональных данных, подбором контекста, валидацией ответа и политик безопасности.
 
-**Стек:** TypeScript, JavaScript, Node.js, Fastify, PostgreSQL, pgvector, pg-boss, PGMQ, Supabase, Cloudflare Workers, Next.js, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Java 21, Spring AI
+**Стек:** TypeScript, JavaScript, Node.js, Fastify, PostgreSQL, pgvector, pg-boss, PGMQ, Supabase, Cloudflare Workers, Next.js, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ### Senior Software Engineer | LINEATE (AdTech) | Июн 2024 — авг 2025
 
@@ -77,7 +76,7 @@ Senior Java Backend Engineer: 8 лет в backend-разработке, из н�
 - **Архитектура и API:** распределённые системы, событийная архитектура, идемпотентность, обработка отказов, REST, SOAP, GraphQL, gRPC, OpenAPI
 - **Тестирование:** JUnit 5, Mockito, интеграционное и нагрузочное тестирование, SonarQube
 - **Дополнительный продуктовый стек:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, Supabase, Python, Flask, Telegram Mini Apps
-- **AI и продуктовые интеграции:** RAG, гибридный поиск (pgvector + Full-Text Search), оценка качества LLM на размеченных данных, prompt engineering, LLM guardrails, структурированный вывод LLM, Spring AI, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
+- **AI и продуктовые интеграции:** RAG, гибридный поиск (pgvector + Full-Text Search), оценка качества LLM на размеченных данных, prompt engineering, LLM guardrails, структурированный вывод LLM, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ## Образование
 
