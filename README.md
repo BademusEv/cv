@@ -25,9 +25,8 @@ Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 - Built RAG over a versioned PostgreSQL knowledge base (Full-Text Search, pgvector hybrid retrieval) with grounding guardrails and an offline evaluation loop on human-labeled data.
 - **Bali DJ School** — a first-line AI bot for Instagram Direct on Cloudflare Workers and Supabase, made reliable with PGMQ queues, a durable outbox, per-lead concurrency control, and bounded retries: 625 leads in four months, median first response cut from about 2.5 hours to about 1 minute.
 - **Wedroom** — a multi-tenant SaaS for wedding agencies on Next.js, Fastify, tRPC, Prisma, and PostgreSQL, in production with the first agency since November 2026.
-- **AI Incident Assistant** ([open source](https://github.com/BademusEv/AI-Incident-Assistant)) — a Java 21, Spring Boot, and Spring AI service for first-pass incident triage: a deterministic pipeline around an LLM with PII scrubbing, context retrieval, and response and security-policy validation.
 
-**Stack:** TypeScript, JavaScript, Node.js, Fastify, PostgreSQL, pgvector, pg-boss, PGMQ, Supabase, Cloudflare Workers, Next.js, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Java 21, Spring AI
+**Stack:** TypeScript, JavaScript, Node.js, Fastify, PostgreSQL, pgvector, pg-boss, PGMQ, Supabase, Cloudflare Workers, Next.js, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ### Senior Software Engineer | LINEATE (AdTech) | Jun 2024 — Aug 2025
 
@@ -77,7 +76,7 @@ Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 - **Architecture and APIs:** Distributed systems, event-driven architecture, idempotency, failure handling, REST, SOAP, GraphQL, gRPC, OpenAPI
 - **Testing:** JUnit 5, Mockito, integration and load testing, SonarQube
 - **Additional Product Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, Supabase, Python, Flask, Telegram Mini Apps
-- **AI and Product Integrations:** RAG, hybrid search (pgvector + Full-Text Search), LLM evaluation on labeled data, prompt engineering, LLM guardrails, structured LLM outputs, Spring AI, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
+- **AI and Product Integrations:** RAG, hybrid search (pgvector + Full-Text Search), LLM evaluation on labeled data, prompt engineering, LLM guardrails, structured LLM outputs, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ## Education
 
