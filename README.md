@@ -7,30 +7,29 @@ Remote B2B contracts · Open to relocation
 
 ## About
 
-Senior Java Backend Engineer with 7+ years of experience building and modernizing distributed systems in FinTech, AdTech, and e-commerce. Core stack: Java 8–21, Spring Boot and WebFlux, Kafka, PostgreSQL, Redis, Kubernetes; focused on backend performance, reliability, and observability.
+Senior Java Backend Engineer with 8 years in backend engineering, 7 of them building and modernizing distributed Java systems in FinTech, AdTech, and e-commerce. Core stack: Java 8–21, Spring Boot and WebFlux, Kafka, PostgreSQL, Redis, Kubernetes; focused on backend performance, reliability, and observability.
 
 - Led a C#-to-Java service migration that raised throughput from 350 to 1,400 RPS in load tests and reached 300+ RPS per pod at 48 ms P99 in production.
 - Cut P99 latency from 150 ms to 60 ms in a distributed system of 6+ services; built transactional Kafka processing with idempotent consumers and an outbox for bank card issuance flows.
 - Periodically covered for the Team Lead of a 4–6 engineer team and mentored junior engineers.
-- Since 2025, independently designing and shipping production client products with LLM integrations: RAG, queues, and idempotent webhook pipelines.
+- Since 2025, independently designing and shipping client products to production — a CRM with LLM sales tooling, a multi-tenant SaaS, an AI lead bot: RAG, evaluation on labeled data, queues, idempotent webhook pipelines.
 
 Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 
 ## Work Experience
 
-### Independent Software Engineer | Client Products and AI Automation | Aug 2025 — Present
+### Independent Software Engineer | Client Products and AI Integration for Business | Aug 2025 — Present
 
-- **Business Honest** — a CRM and AI sales-enablement platform for a B2B business school: architected and built a Fastify/PostgreSQL core service with server-side authentication, RBAC, background jobs, and an auditable error log.
-- Built a React portal and a Telegram Mini App where managers handle clients, contacts, and call history.
-- Integrated Zoom: Server-to-Server OAuth, signed webhook verification, idempotent call synchronization with deduplication of repeated events, transcripts, and AI Companion summaries.
-- Implemented AI call classification and OpenRouter-based generation of versioned, editable follow-up drafts and preparation briefs for the next sales call, delivered to Telegram.
-- Built a RAG pipeline over a versioned PostgreSQL knowledge base: SQL retrieval, Full-Text Search with Russian morphology, tag- and synonym-based scoring.
-- Added grounding guardrails: facts about tariffs, cases, and modules reach the LLM output only from verified knowledge-base records.
-- **Bali DJ School** — a multilingual first-line AI bot for Instagram Direct on Cloudflare Workers, Supabase, and OpenRouter: knowledge-base answers, seven-step lead qualification, Telegram handoff to a manager.
-- Made the bot reliable with PGMQ queues, a durable outbox, per-lead concurrency control, bounded retries, and regression tests.
-- **BuildTrack** — a role-based construction-management platform for the UAE market on Next.js/Supabase: tenders, contracts, budgets, work reports, payments; Dockerized two-service deployment.
+- **Business Honest** — a CRM and AI sales-enablement platform for a B2B business school, in production with 50+ clients and 200+ recorded sales calls: built a multi-tenant Fastify/PostgreSQL core service (server-side sessions, RBAC, pg-boss jobs, audit trail) and a React portal for managers.
+- Integrated Zoom: Server-to-Server OAuth, signed webhook verification, idempotent call synchronization with event deduplication, transcripts, and AI Companion summaries.
+- Implemented AI call classification and generation of versioned, editable follow-up drafts and sales-preparation briefs through an admin-selectable LLM provider (OpenRouter or Claude API) with per-run cost tracking.
+- Built RAG over a versioned PostgreSQL knowledge base: Full-Text Search with Russian morphology, tag and synonym scoring, and hybrid retrieval (pgvector + Full-Text Search fused through RRF); grounding guardrails admit only verified knowledge-base facts and transcript-backed client facts into the LLM output.
+- Built an offline evaluation loop (golden sets for retrieval and generated documents, a classifier benchmark on human-labeled calls) and run production operations: Docker Compose releases, encrypted offsite backups with restore drills, host hardening.
+- **Wedroom** — a multi-tenant SaaS for wedding agencies, in production with the first agency since November 2026: an organizer panel and a couple-facing cabinet on Next.js, Fastify, tRPC, Prisma, and PostgreSQL, with CI running integration and Playwright end-to-end suites.
+- **Bali DJ School** — a multilingual first-line AI bot for Instagram Direct on Cloudflare Workers, Supabase, and OpenRouter with lead qualification and Telegram handoff: 625 leads in four months, median first response cut from about 2.5 hours to about 1 minute; reliability through PGMQ queues, a durable outbox, per-lead concurrency control, and bounded retries.
+- **BuildTrack** — a role-based construction-management platform for the UAE market on Next.js/Supabase: tenders, contracts, budgets, work reports, payments.
 
-**Stack:** TypeScript, Node.js, Python, Fastify, React, Next.js, Cloudflare Workers, Flask, PostgreSQL, Supabase, pg-boss, PGMQ, Docker, OpenRouter, Zoom API, Instagram Graph API, Telegram Bot API and Mini Apps, Google Drive API, CI/CD
+**Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, PostgreSQL, pgvector, Supabase, pg-boss, PGMQ, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Playwright, CI/CD
 
 ### Senior Software Engineer | LINEATE (AdTech) | Jun 2024 — Aug 2025
 
@@ -79,8 +78,8 @@ Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 - **Cloud and Delivery:** AWS, Docker, Kubernetes, OpenShift, ArgoCD, Jenkins, GitHub Actions, Prometheus, Grafana, OpenTelemetry
 - **Architecture and APIs:** Distributed systems, event-driven architecture, idempotency, failure handling, REST, SOAP, GraphQL, gRPC, OpenAPI
 - **Testing:** JUnit 5, Mockito, integration and load testing, SonarQube
-- **Additional Product Stack:** TypeScript, Node.js, Fastify, React, Next.js, Cloudflare Workers, Supabase, Python, Flask, Telegram Mini Apps
-- **AI and Product Integrations:** Retrieval-Augmented Generation (RAG), prompt engineering, LLM guardrails, structured LLM outputs, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Google Drive API
+- **Additional Product Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, Supabase, Python, Flask, Telegram Mini Apps
+- **AI and Product Integrations:** RAG, hybrid search (pgvector + Full-Text Search), LLM evaluation on labeled data, prompt engineering, LLM guardrails, structured LLM outputs, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ## Education
 
