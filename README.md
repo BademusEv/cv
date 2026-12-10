@@ -12,7 +12,7 @@ Senior Java Backend Engineer with 8 years in backend engineering, 7 of them buil
 - Led a C#-to-Java service migration that raised throughput from 350 to 1,400 RPS in load tests and reached 300+ RPS per pod at 48 ms P99 in production.
 - Cut P99 latency from 150 ms to 60 ms in a distributed system of 6+ services; built transactional Kafka processing with idempotent consumers and an outbox for bank card issuance flows.
 - Periodically covered for the Team Lead of a 4–6 engineer team and mentored junior engineers.
-- Since 2025, independently designing and shipping client products to production — a CRM with LLM sales tooling, a multi-tenant SaaS, an AI lead bot: RAG, evaluation on labeled data, queues, idempotent webhook pipelines.
+- Since 2025, independently designing and shipping client backend products with LLM integrations to production: durable queues, idempotent webhook pipelines, outbox, RAG on PostgreSQL.
 
 Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 
@@ -20,16 +20,14 @@ Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 
 ### Independent Software Engineer | Client Products and AI Integration for Business | Aug 2025 — Present
 
-- **Business Honest** — a CRM and AI sales-enablement platform for a B2B business school, in production with 50+ clients and 200+ recorded sales calls: built a multi-tenant Fastify/PostgreSQL core service (server-side sessions, RBAC, pg-boss jobs, audit trail) and a React portal for managers.
-- Integrated Zoom: Server-to-Server OAuth, signed webhook verification, idempotent call synchronization with event deduplication, transcripts, and AI Companion summaries.
-- Implemented AI call classification and generation of versioned, editable follow-up drafts and sales-preparation briefs through an admin-selectable LLM provider (OpenRouter or Claude API) with per-run cost tracking.
-- Built RAG over a versioned PostgreSQL knowledge base: Full-Text Search with Russian morphology, tag and synonym scoring, and hybrid retrieval (pgvector + Full-Text Search fused through RRF); grounding guardrails admit only verified knowledge-base facts and transcript-backed client facts into the LLM output.
-- Built an offline evaluation loop (golden sets for retrieval and generated documents, a classifier benchmark on human-labeled calls) and run production operations: Docker Compose releases, encrypted offsite backups with restore drills, host hardening.
-- **Wedroom** — a multi-tenant SaaS for wedding agencies, in production with the first agency since November 2026: an organizer panel and a couple-facing cabinet on Next.js, Fastify, tRPC, Prisma, and PostgreSQL, with CI running integration and Playwright end-to-end suites.
-- **Bali DJ School** — a multilingual first-line AI bot for Instagram Direct on Cloudflare Workers, Supabase, and OpenRouter with lead qualification and Telegram handoff: 625 leads in four months, median first response cut from about 2.5 hours to about 1 minute; reliability through PGMQ queues, a durable outbox, per-lead concurrency control, and bounded retries.
-- **BuildTrack** — a role-based construction-management platform for the UAE market on Next.js/Supabase: tenders, contracts, budgets, work reports, payments.
+- **Business Honest** — a CRM and AI sales-enablement platform for a B2B business school, in production with 50+ clients and 200+ recorded sales calls: built and operate a multi-tenant Fastify/PostgreSQL core service with server-side sessions, RBAC, pg-boss background jobs, and an audit trail.
+- Integrated Zoom through Server-to-Server OAuth and signed webhooks with idempotent call synchronization and event deduplication; LLM generation runs as durable queue jobs with idempotency keys, retries, and per-run cost tracking.
+- Built RAG over a versioned PostgreSQL knowledge base (Full-Text Search, pgvector hybrid retrieval) with grounding guardrails and an offline evaluation loop on human-labeled data.
+- **Bali DJ School** — a first-line AI bot for Instagram Direct on Cloudflare Workers and Supabase, made reliable with PGMQ queues, a durable outbox, per-lead concurrency control, and bounded retries: 625 leads in four months, median first response cut from about 2.5 hours to about 1 minute.
+- **Wedroom** — a multi-tenant SaaS for wedding agencies on Next.js, Fastify, tRPC, Prisma, and PostgreSQL, in production with the first agency since November 2026.
+- **AI Incident Assistant** ([open source](https://github.com/BademusEv/AI-Incident-Assistant)) — a Java 21, Spring Boot, and Spring AI service for first-pass incident triage: a deterministic pipeline around an LLM with PII scrubbing, context retrieval, and response and security-policy validation.
 
-**Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, PostgreSQL, pgvector, Supabase, pg-boss, PGMQ, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Playwright, CI/CD
+**Stack:** TypeScript, JavaScript, Node.js, Fastify, PostgreSQL, pgvector, pg-boss, PGMQ, Supabase, Cloudflare Workers, Next.js, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Java 21, Spring AI
 
 ### Senior Software Engineer | LINEATE (AdTech) | Jun 2024 — Aug 2025
 
@@ -79,7 +77,7 @@ Open to remote Senior Java Backend Engineer roles, including B2B contracts.
 - **Architecture and APIs:** Distributed systems, event-driven architecture, idempotency, failure handling, REST, SOAP, GraphQL, gRPC, OpenAPI
 - **Testing:** JUnit 5, Mockito, integration and load testing, SonarQube
 - **Additional Product Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, Supabase, Python, Flask, Telegram Mini Apps
-- **AI and Product Integrations:** RAG, hybrid search (pgvector + Full-Text Search), LLM evaluation on labeled data, prompt engineering, LLM guardrails, structured LLM outputs, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
+- **AI and Product Integrations:** RAG, hybrid search (pgvector + Full-Text Search), LLM evaluation on labeled data, prompt engineering, LLM guardrails, structured LLM outputs, Spring AI, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ## Education
 
