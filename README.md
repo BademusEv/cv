@@ -12,7 +12,7 @@ Senior Java Backend Engineer: 8 лет в backend-разработке, из н�
 - Руководил миграцией сервиса с C# на Java: пропускная способность в нагрузочных тестах выросла с 350 до 1 400 RPS, в production — 300+ RPS на pod при P99 48 мс.
 - Снизил P99 latency со 150 до 60 мс в распределённой системе из 6+ сервисов; строил транзакционную обработку на Kafka с идемпотентными consumers и outbox в процессах выпуска банковских карт.
 - Периодически замещал тимлида команды из 4–6 инженеров, менторил junior-разработчиков.
-- С 2025 года самостоятельно проектирую и довожу до production клиентские продукты — CRM с LLM-инструментами для продаж, мультитенантный SaaS, AI-бот для лидов: RAG, оценка качества на размеченных данных, очереди, идемпотентные webhook-пайплайны.
+- С 2025 года самостоятельно проектирую и довожу до production клиентские backend-продукты с LLM-интеграциями: durable-очереди, идемпотентные webhook-пайплайны, outbox, RAG на PostgreSQL.
 
 Рассматриваю удалённые позиции Senior Java Backend Engineer, в том числе по B2B-контракту.
 
@@ -20,16 +20,14 @@ Senior Java Backend Engineer: 8 лет в backend-разработке, из н�
 
 ### Независимый разработчик ПО | Клиентские продукты и интеграция AI в бизнес | Авг 2025 — настоящее время
 
-- **Business Honest** — CRM и AI-платформа поддержки B2B-продаж для бизнес-школы, в production: 50+ клиентов и 200+ записанных созвонов. Разработал мультитенантный core-сервис на Fastify/PostgreSQL (серверные сессии, RBAC, фоновые задачи на pg-boss, журнал аудита) и React-портал для менеджеров.
-- Интегрировал Zoom: Server-to-Server OAuth, проверка подписей webhook, идемпотентная синхронизация звонков с дедупликацией событий, транскрипции и сводки AI Companion.
-- Реализовал AI-классификацию созвонов и генерацию версионируемых, редактируемых черновиков follow-up и подготовки к продаже через LLM-провайдера по выбору администратора (OpenRouter или Claude API) с учётом стоимости каждого запуска.
-- Построил RAG поверх версионируемой базы знаний в PostgreSQL: Full-Text Search с русской морфологией, скоринг по тегам и синонимам, гибридный поиск (pgvector + Full-Text Search со слиянием через RRF); grounding guardrails пропускают в ответ LLM только проверенные факты базы знаний и факты о клиенте, подтверждённые транскриптом.
-- Построил контур офлайн-оценки качества (золотые наборы для поиска и готовых документов, замер классификатора на созвонах, размеченных человеком) и сопровождаю production: релизы через Docker Compose, шифрованные бэкапы вне сервера с проверкой восстановления, защита серверов.
-- **Wedroom** — мультитенантный SaaS для свадебных агентств, в production с первым агентством с ноября 2026: панель организатора и кабинет пары на Next.js, Fastify, tRPC, Prisma и PostgreSQL, CI с интеграционными и end-to-end тестами на Playwright.
-- **Bali DJ School** — многоязычный AI-бот первой линии для Instagram Direct на Cloudflare Workers, Supabase и OpenRouter с квалификацией лидов и передачей менеджеру в Telegram: 625 лидов за четыре месяца, медиана первого ответа сократилась примерно с 2,5 часа до 1 минуты; надёжность — PGMQ-очереди, outbox, контроль конкурентной обработки одного лида, ограниченные повторы.
-- **BuildTrack** — ролевая платформа управления строительными проектами для рынка ОАЭ на Next.js/Supabase: тендеры, договоры, бюджеты, отчёты о работах, платежи.
+- **Business Honest** — CRM и AI-платформа поддержки B2B-продаж для бизнес-школы, в production: 50+ клиентов и 200+ записанных созвонов. Разработал и сопровождаю мультитенантный core-сервис на Fastify/PostgreSQL с серверными сессиями, RBAC, фоновыми задачами на pg-boss и журналом аудита.
+- Интегрировал Zoom через Server-to-Server OAuth и подписанные webhook: идемпотентная синхронизация звонков с дедупликацией событий. LLM-генерация выполняется как durable-задачи очереди с ключами идемпотентности, повторами и учётом стоимости каждого запуска.
+- Построил RAG поверх версионируемой базы знаний в PostgreSQL (Full-Text Search, гибридный поиск на pgvector) с grounding guardrails и контуром офлайн-оценки на данных, размеченных человеком.
+- **Bali DJ School** — AI-бот первой линии для Instagram Direct на Cloudflare Workers и Supabase; надёжность обеспечивают PGMQ-очереди, outbox, контроль конкурентной обработки одного лида и ограниченные повторы. 625 лидов за четыре месяца, медиана первого ответа сократилась примерно с 2,5 часа до 1 минуты.
+- **Wedroom** — мультитенантный SaaS для свадебных агентств на Next.js, Fastify, tRPC, Prisma и PostgreSQL, в production с первым агентством с ноября 2026.
+- **AI Incident Assistant** ([open source](https://github.com/BademusEv/AI-Incident-Assistant)) — сервис первичного разбора инцидентов на Java 21, Spring Boot и Spring AI: детерминированный пайплайн вокруг LLM с очисткой персональных данных, подбором контекста, валидацией ответа и политик безопасности.
 
-**Стек:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, PostgreSQL, pgvector, Supabase, pg-boss, PGMQ, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Playwright, CI/CD
+**Стек:** TypeScript, JavaScript, Node.js, Fastify, PostgreSQL, pgvector, pg-boss, PGMQ, Supabase, Cloudflare Workers, Next.js, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Java 21, Spring AI
 
 ### Senior Software Engineer | LINEATE (AdTech) | Июн 2024 — авг 2025
 
@@ -79,7 +77,7 @@ Senior Java Backend Engineer: 8 лет в backend-разработке, из н�
 - **Архитектура и API:** распределённые системы, событийная архитектура, идемпотентность, обработка отказов, REST, SOAP, GraphQL, gRPC, OpenAPI
 - **Тестирование:** JUnit 5, Mockito, интеграционное и нагрузочное тестирование, SonarQube
 - **Дополнительный продуктовый стек:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, Supabase, Python, Flask, Telegram Mini Apps
-- **AI и продуктовые интеграции:** RAG, гибридный поиск (pgvector + Full-Text Search), оценка качества LLM на размеченных данных, prompt engineering, LLM guardrails, структурированный вывод LLM, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
+- **AI и продуктовые интеграции:** RAG, гибридный поиск (pgvector + Full-Text Search), оценка качества LLM на размеченных данных, prompt engineering, LLM guardrails, структурированный вывод LLM, Spring AI, OpenRouter, OpenAI API, Claude API, Zoom API, Instagram Graph API, Telegram Bot API
 
 ## Образование
 
