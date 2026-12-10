@@ -31,9 +31,8 @@ Open to remote AI Engineer and Senior Backend Engineer roles on LLM products, in
 - Made the bot reliable with PGMQ queues, a durable outbox, per-lead concurrency control, bounded retries, and regression tests.
 - **Wedroom** — a multi-tenant SaaS for wedding agencies, in production with the first agency since November 2026: an organizer panel and a couple-facing cabinet on Next.js, Fastify, tRPC, Prisma, and PostgreSQL, with CI running integration and Playwright end-to-end suites.
 - **BuildTrack** — a role-based construction-management platform for the UAE market on Next.js/Supabase: tenders, contracts, budgets, work reports, payments.
-- **AI Incident Assistant** ([open source](https://github.com/BademusEv/AI-Incident-Assistant)) — a Java 21, Spring Boot, and Spring AI service for first-pass incident triage: a deterministic pipeline around an LLM with PII scrubbing, context retrieval, structured output, and response and security-policy validation.
 
-**Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, PostgreSQL, pgvector, Supabase, pg-boss, PGMQ, Docker, OpenRouter, Claude API, Spring AI, Zoom API, Instagram Graph API, Telegram Bot API, Playwright, CI/CD
+**Stack:** TypeScript, JavaScript, Node.js, Fastify, React, Next.js, tRPC, Prisma, Cloudflare Workers, PostgreSQL, pgvector, Supabase, pg-boss, PGMQ, Docker, OpenRouter, Claude API, Zoom API, Instagram Graph API, Telegram Bot API, Playwright, CI/CD
 
 ### Senior Software Engineer | LINEATE (AdTech) | Jun 2024 — Aug 2025
 
@@ -65,7 +64,7 @@ Open to remote AI Engineer and Senior Backend Engineer roles on LLM products, in
 
 ## Skills
 
-- **AI and LLM:** RAG, hybrid search (pgvector + Full-Text Search, RRF), LLM evaluation on labeled data, grounding guardrails, structured LLM outputs, prompt engineering, OpenRouter, Claude API, OpenAI API, Spring AI
+- **AI and LLM:** RAG, hybrid search (pgvector + Full-Text Search, RRF), LLM evaluation on labeled data, grounding guardrails, structured LLM outputs, prompt engineering, OpenRouter, Claude API, OpenAI API
 - **Backend:** Java 8–21, Spring Boot, Spring WebFlux, TypeScript, JavaScript, Node.js, Fastify, tRPC, Python
 - **Data and Messaging:** PostgreSQL, pgvector, Redis, MySQL, DynamoDB, Elasticsearch, Apache Kafka, RabbitMQ, pg-boss, PGMQ
 - **Cloud and Delivery:** AWS, Cloudflare Workers, Supabase, Docker, Kubernetes, ArgoCD, GitHub Actions, Prometheus, Grafana, OpenTelemetry
