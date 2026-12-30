@@ -9,7 +9,7 @@ Remote · Full-time or B2B contract · Open to relocation
 
 Senior Java Backend Engineer with 8 years in backend engineering, 7 of them building and modernizing distributed Java systems and microservices in FinTech, AdTech, and e-commerce. Core stack: Java 8–21, Spring Boot and WebFlux, Kafka, PostgreSQL, Redis, Kubernetes; focused on backend performance, reliability, and observability.
 
-- Led a C#-to-Java service migration: the new service met its load-test target of 1,400 RPS (4x the legacy service's 350 RPS) and ran in production at 300+ RPS per pod with 48 ms P99.
+- Led a C#-to-Java service migration: the new service handled 3,000 RPS in performance testing, 10x the average peak load of 300 RPS, and ran in production with 48 ms P99.
 - Cut P99 latency from 150 ms to 60 ms in a distributed system of 6+ services; built transactional Kafka processing with idempotent consumers and an outbox for bank card issuance flows.
 - Covered for the Team Lead of a 4–6 engineer team during absences and mentored junior engineers.
 - Since 2025, independently designing and shipping to production client backend products on Node.js/TypeScript with LLM integrations: queues, idempotent webhook pipelines, outbox, RAG on PostgreSQL.
@@ -28,8 +28,8 @@ Senior Java Backend Engineer with 8 years in backend engineering, 7 of them buil
 
 ### Senior Software Engineer | LINEATE — ad-serving platform (AdTech, SSP/DSP) | Jun 2024 — Aug 2025
 
-- Led and implemented the migration of a legacy C# service to Java and Spring WebFlux. The architecture was designed for an expected 10x growth in request rate and JSON payload volume; load tests confirmed the target throughput of 1,400 RPS, 4x the legacy service's 350 RPS.
-- Operated the service across two regions and eight pods; production performance reached 300+ RPS per pod at 48 ms P99. Designed the rollout — Blue-Green and Rolling Update with feature flags — delivered through ArgoCD.
+- Led and implemented the migration of a legacy C# service to Java and Spring WebFlux. The architecture was designed for an expected 10x growth in request rate and JSON payload volume; performance tests confirmed the target throughput of 3,000 RPS, 10x the average peak load of 300 RPS.
+- Operated the service across two regions and eight pods at 300 RPS average peak load with 48 ms P99. Designed the rollout — Blue-Green and Rolling Update with feature flags — delivered through ArgoCD.
 - Chose REST over gRPC after analyzing migration cost and observability requirements; replaced chains of sequential REST requests with a single GraphQL endpoint, reducing client round trips and simplifying frontend integration.
 - Introduced centralized Redis full-response caching to reduce database load; used Virtual Threads for a blocking workload and removed memory hotspots through profiling and JVM tuning.
 - Delivered ad-serving features in the DSP and SSP engines — product-ads auction, slot-level re-ranking, publisher and placement targeting, database-driven feature flags — from technical design document to production release.
