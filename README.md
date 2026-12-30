@@ -12,7 +12,7 @@ Senior Backend & AI Engineer with 8 years in backend engineering. Since 2025, in
 - Shipped four client products to production, including an AI lead-qualification bot (625 leads in four months; median first response cut from about 2.5 hours to about 1 minute) and a CRM with LLM sales tooling for a business school.
 - Built RAG with hybrid retrieval (pgvector + PostgreSQL Full-Text Search), grounding guardrails, and an offline evaluation loop on golden sets and human-labeled calls.
 - Built multi-step LLM generation through OpenRouter and Claude API with structured outputs, running as persistent queue jobs with retries and per-run cost tracking.
-- Backend foundation: led a C#-to-Java service migration that met its load-test target of 1,400 RPS (4x the legacy service); built transactional Kafka processing with idempotent consumers and an outbox for bank card issuance flows.
+- Backend foundation: led a C#-to-Java service migration that met its performance-test target of 3,000 RPS (10x the average peak load); built transactional Kafka processing with idempotent consumers and an outbox for bank card issuance flows.
 
 ## Work Experience
 
@@ -34,7 +34,7 @@ Senior Backend & AI Engineer with 8 years in backend engineering. Since 2025, in
 
 ### Senior Software Engineer | LINEATE — ad-serving platform (AdTech, SSP/DSP) | Jun 2024 — Aug 2025
 
-- Led and implemented the migration of a legacy C# service to Java and Spring WebFlux: load tests confirmed the target throughput of 1,400 RPS, 4x the legacy service's 350 RPS; in production the service ran across two regions and eight pods at 300+ RPS per pod and 48 ms P99.
+- Led and implemented the migration of a legacy C# service to Java and Spring WebFlux: performance tests confirmed the target throughput of 3,000 RPS, 10x the average peak load of 300 RPS; in production the service ran across two regions and eight pods at 48 ms P99.
 - Introduced centralized Redis full-response caching and replaced chains of sequential REST requests with a single GraphQL endpoint; designed the rollout — Blue-Green and Rolling Update with feature flags — delivered through ArgoCD.
 - Delivered ad-serving features in the DSP and SSP engines (product-ads auction, slot-level re-ranking, targeting, feature flags) from technical design document to release; ran Gatling capacity tests for a 10x-scale initiative.
 - Covered for the Team Lead of a 4–6 engineer team during absences: technical coordination, architectural decisions, and rollout planning.
